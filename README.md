@@ -13,57 +13,57 @@
 
 | # | Note | Pages | What it covers |
 |---|---|---|---|
-| 1 | [Data Analytics Foundations](./Data_Analytics_Foundations_Notes_Aniket_Patil.pdf) | 26 | analyst workflow, data types, KPIs, the analytics lifecycle |
-| 2 | [Excel](./Excel_Notes_Aniket_Patil.pdf) | 28 | formulas, lookups, PivotTables, charts, dashboards |
-| 3 | [Google Sheets for Analysts](./Google_Sheets_for_Analysts_Notes_Aniket_Patil.pdf) | 25 | QUERY, ARRAYFORMULA, IMPORTRANGE, Apps Script basics |
-| 4 | [Statistics for Data Analysts](./Statistics_for_Data_Analysts_Notes_Aniket_Patil.pdf) | 36 | distributions, hypothesis tests, A/B testing, regression |
+| 1 | [Data Analytics Foundations](./Analytics_Foundations_Notes.pdf) | 26 | analyst workflow, data types, KPIs, the analytics lifecycle |
+| 2 | [Excel](./Excel_Notes.pdf) | 28 | formulas, lookups, PivotTables, charts, dashboards |
+| 3 | [Google Sheets for Analysts](./Google_Sheets_Notes.pdf) | 25 | QUERY, ARRAYFORMULA, IMPORTRANGE, Apps Script basics |
+| 4 | [Statistics for Data Analysts](./Statistics_Notes.pdf) | 36 | distributions, hypothesis tests, A/B testing, regression |
 
 ### 2. SQL
 
 | # | Note | Pages | What it covers |
 |---|---|---|---|
-| 5 | [SQL](./SQL_Notes_Aniket_Patil.pdf) | 58 | joins, aggregation, CTEs, window functions, performance |
-| 6 | [SQL Interview Problems](./SQL_Interview_Problems_Notes_Aniket_Patil.pdf) | 51 | 100 solved interview problems |
+| 5 | [SQL](./SQL_Notes.pdf) | 58 | joins, aggregation, CTEs, window functions, performance |
+| 6 | [SQL Interview Problems](./SQL_Interview_Problems_Notes.pdf) | 51 | 100 solved interview problems |
 
 ### 3. Data preparation & modelling
 
 | # | Note | Pages | What it covers |
 |---|---|---|---|
-| 7 | [Data Cleaning & Data Quality](./Data_Cleaning_and_Data_Quality_Notes_Aniket_Patil.pdf) | 24 | missing values, duplicates, validation, quality checks |
-| 8 | [Power Query & M](./Power_Query_and_M_Notes_Aniket_Patil.pdf) | 25 | transformations, M language, query folding |
-| 9 | [Data Modeling for Analysts](./Data_Modeling_for_Analysts_Notes_Aniket_Patil.pdf) | 25 | star schemas, relationships, grain, SCDs |
+| 7 | [Data Cleaning & Data Quality](./Data_Cleaning_Notes.pdf) | 24 | missing values, duplicates, validation, quality checks |
+| 8 | [Power Query & M](./Power_Query_Notes.pdf) | 25 | transformations, M language, query folding |
+| 9 | [Data Modeling for Analysts](./Data_Modeling_Notes.pdf) | 25 | star schemas, relationships, grain, SCDs |
 
 ### 4. BI & visualisation
 
 | # | Note | Pages | What it covers |
 |---|---|---|---|
-| 10 | [Power BI](./Power_BI_Notes_Aniket_Patil.pdf) | 35 | data model, DAX, visuals, publishing |
-| 11 | [Advanced DAX & Power BI Performance](./Advanced_DAX_and_Power_BI_Performance_Notes_Aniket_Patil.pdf) | 25 | CALCULATE, context, calculation groups, tuning |
-| 12 | [Tableau](./Tableau_Notes_Aniket_Patil.pdf) | 22 | calculations, LOD expressions, dashboards |
-| 13 | [Looker Studio & Looker](./Looker_Studio_and_Looker_Notes_Aniket_Patil.pdf) | 19 | reports, blending, LookML basics |
-| 14 | [Data Storytelling & Dashboard Design](./Data_Storytelling_and_Dashboard_Design_Notes_Aniket_Patil.pdf) | 24 | chart choice, layout, narrative |
+| 10 | [Power BI](./Power_BI_Notes.pdf) | 35 | data model, DAX, visuals, publishing |
+| 11 | [Advanced DAX & Power BI Performance](./Advanced_DAX_Notes.pdf) | 25 | CALCULATE, context, calculation groups, tuning |
+| 12 | [Tableau](./Tableau_Notes.pdf) | 22 | calculations, LOD expressions, dashboards |
+| 13 | [Looker Studio & Looker](./Looker_Studio_Notes.pdf) | 19 | reports, blending, LookML basics |
+| 14 | [Data Storytelling & Dashboard Design](./Data_Storytelling_Notes.pdf) | 24 | chart choice, layout, narrative |
 
 ### 5. Python & AI
 
 | # | Note | Pages | What it covers |
 |---|---|---|---|
-| 15 | [Python](./Python_Notes_Aniket_Patil.pdf) | 32 | pandas, NumPy, cleaning, analysis, charts |
-| 16 | [Gen AI](./Gen_AI_Notes_Aniket_Patil.pdf) | 25 | LLMs, prompting, RAG, AI for analysts |
+| 15 | [Python](./Python_Notes.pdf) | 32 | pandas, NumPy, cleaning, analysis, charts |
+| 16 | [Gen AI](./Gen_AI_Notes.pdf) | 25 | LLMs, prompting, RAG, AI for analysts |
 
 ### 6. Business & domain
 
 | # | Note | Pages | What it covers |
 |---|---|---|---|
-| 17 | [Product & Business Metrics](./Product_and_Business_Metrics_Notes_Aniket_Patil.pdf) | 24 | funnels, retention, cohorts, unit economics |
-| 18 | [Excel Financial Modelling & What-if](./Excel_Financial_Modelling_and_What_if_Notes_Aniket_Patil.pdf) | 27 | 3-statement basics, scenarios, sensitivity |
-| 19 | [Supply Chain Analytics](./Supply_Chain_Analytics_Notes_Aniket_Patil.pdf) | 28 | forecasting, inventory, logistics KPIs |
-| 20 | [Analytics Case Studies & Guesstimates](./Analytics_Case_Studies_and_Guesstimates_Notes_Aniket_Patil.pdf) | 25 | case frameworks, market sizing |
+| 17 | [Product & Business Metrics](./Business_Metrics_Notes.pdf) | 24 | funnels, retention, cohorts, unit economics |
+| 18 | [Excel Financial Modelling & What-if](./Excel_Financial_Modelling_Notes.pdf) | 27 | 3-statement basics, scenarios, sensitivity |
+| 19 | [Supply Chain Analytics](./Supply_Chain_Analytics_Notes.pdf) | 28 | forecasting, inventory, logistics KPIs |
+| 20 | [Analytics Case Studies & Guesstimates](./Case_Studies_and_Guesstimates_Notes.pdf) | 25 | case frameworks, market sizing |
 
 ### 7. Career
 
 | # | Note | Pages | What it covers |
 |---|---|---|---|
-| 21 | [Analytics Leadership](./Analytics_Leadership_Notes_Aniket_Patil.pdf) | 23 | stakeholders, prioritisation, leading analytics teams |
+| 21 | [Analytics Leadership](./Analytics_Leadership_Notes.pdf) | 23 | stakeholders, prioritisation, leading analytics teams |
 
 ---
 
